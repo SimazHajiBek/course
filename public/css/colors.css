@@ -1,0 +1,33 @@
+:root {
+    --primary-color: rgb(42, 199, 199);
+    --secondary-color:rgb(205, 106, 139);
+    --success-color: #198754;
+    --danger-color: #dc3545;
+    --light-color: #f8f9fa;
+    --dark-color: #303840;
+}
+
+/* تطبيق الألوان على عناصر محددة */
+body {
+    background-color: var(--light-color);
+    color: rgb(205, 106, 139);
+}
+
+.navbar {
+    background-color: var(--primary-color) !important;
+    color: var(--secondary-color);
+}
+
+.footer {
+    background-color: var(--dark-color);
+}
+
+.btn-primary {
+    background-color: var(--primary-color);
+    border-color: var(--primary-color);
+}
+
+.btn-success {
+    background-color: var(--success-color);
+    border-color: var(--success-color);
+}
